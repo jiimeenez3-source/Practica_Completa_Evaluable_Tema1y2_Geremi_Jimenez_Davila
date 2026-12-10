@@ -1,0 +1,10 @@
+[versions]
+agp = "9.4.1"
+# 1.7.0 admite API 21 (las versiones nuevas exigen API 23 o más)
+appcompat = "1.7.0"
+
+[libraries]
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }

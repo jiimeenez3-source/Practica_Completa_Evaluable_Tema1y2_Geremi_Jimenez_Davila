@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_principal"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:contentDescription="Escudo del Real Madrid"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/escudo" />
+
+        <TextView
+            android:id="@+id/textSaludo"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/morado"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/editUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:autofillHints="url"
+            android:hint="Escribe una URL"
+            android:inputType="textUri"
+            android:minHeight="48dp"
+            android:text="https://www.realmadrid.com" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/botonLlamada"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:drawableTop="@drawable/ic_telefono"
+                android:padding="12dp"
+                android:text="Llamada"
+                android:textColor="@color/blanco"
+                app:backgroundTint="#2E7D32" />
+
+            <Button
+                android:id="@+id/botonUrl"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:drawableTop="@drawable/ic_web"
+                android:padding="12dp"
+                android:text="URL"
+                android:textColor="@color/blanco"
+                app:backgroundTint="#1565C0" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/botonAlarma"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:drawableTop="@drawable/ic_alarma"
+                android:padding="12dp"
+                android:text="Alarma"
+                android:textColor="@color/blanco"
+                app:backgroundTint="#EF6C00" />
+
+            <Button
+                android:id="@+id/botonYoutube"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:drawableTop="@drawable/ic_video"
+                android:padding="12dp"
+                android:text="YouTube"
+                android:textColor="@color/blanco"
+                app:backgroundTint="#C62828" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/botonConfig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="4dp"
+            android:drawableStart="@drawable/ic_ajustes"
+            android:padding="12dp"
+            android:text="Configuración"
+            android:textColor="@color/blanco"
+            app:backgroundTint="#546E7A" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fondo_config">#FFFFFF</color>
+    <color name="fondo_principal">#F4F1FA</color>
+    <color name="fondo_llamada">#1B1F4A</color>
+    <color name="morado">#4B2E83</color>
+    <color name="dorado">#E5C15A</color>
+    <color name="blanco">#FFFFFF</color>
+</resources>
